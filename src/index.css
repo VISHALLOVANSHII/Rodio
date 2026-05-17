@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0a3d31;
+  --color-brand-dark: #062a22;
+  --color-brand-light: #0f5244;
+  --color-accent: #f5c518;
+  --color-accent-hover: #e6b800;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 font-sans text-gray-700 antialiased;
+  }
+
+  #root {
+    @apply min-h-screen w-full;
+  }
+}
+
+@layer utilities {
+  .hero-curve {
+    clip-path: ellipse(140% 100% at 50% 0%);
+  }
+
+  .section-label {
+    @apply mb-2 inline-block text-sm font-semibold uppercase tracking-widest text-accent;
+  }
+}
+
+/* Google Places dropdown above hero/booking bar */
+.pac-container {
+  z-index: 10000 !important;
+  border-radius: 0.75rem;
+  margin-top: 4px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e5e7eb;
+  font-family: var(--font-sans);
+}
+
+.pac-item {
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.pac-item:hover {
+  background-color: #f0fdf4;
+}
